@@ -17,6 +17,9 @@ print(salida,suma)
         
         # Interpolación de Strings 
         
+        valor= 4+5 > 23
+        print (valor)
+        
         salida = f"""
              ===== Expresiones aritméticas =====
              
